@@ -1,5 +1,5 @@
 # 🏢 What are Addons?
-[Click here to find out about Addons.](https://github.com/scrooch-project/Scrooch3/wiki/🍓-What-are-addons%3F)
+[Click here to find out about Addons.](https://github.com/scrooch-project/Scrooch3/wiki/🏢-What-are-addons%3F)
 
 ***
 
