@@ -13,7 +13,7 @@ Scrooch 3 is built on **PenguinMod**, with extra features, addons, and extension
 Start here if you’re new to Scrooch 3:
 
 
-[Scrooch 3 Guide](url)
+[Scrooch 3 Guide](https://github.com/scrooch-project/Scrooch3/wiki/%F0%9F%A7%B0-Getting-Started-with-Scrooch-3)
 
 💡 Tip: Follow the guide in order for the smoothest experience!
 
