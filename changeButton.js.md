@@ -1,5 +1,3 @@
-# changeButton.js
-
 On Scrooch 3, next to the See Inside button is a useless PenguinMod Feedback button.
 This addon for Scrooch 3 fixes this so you can customise the button to your liking!
 
