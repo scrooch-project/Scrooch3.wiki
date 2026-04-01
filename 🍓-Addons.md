@@ -1,2 +1,9 @@
+# 🏢 What are Addons?
+[Click here to find out about Addons.](https://github.com/scrooch-project/Scrooch3/wiki/🍓-What-are-addons%3F)
+
+***
+
+# 🍓 All Addons
+
 ## [🔼 changeButton.js](https://github.com/scrooch-project/Scrooch3/wiki/changeButton.js)
 Edit the useless "PenguinMod Feedback" button to be your own button of your choice! Change Text and the link!
