@@ -4,7 +4,7 @@
 
 ---
 
-You can import Addons by putting this under the second to last line on index.html and editor.html:
+You can import Addons by putting this but pointing to your addon under the second to last line on index.html and editor.html:
 
 `<script src="scrooch3/changeButton.js"></script>`
 
