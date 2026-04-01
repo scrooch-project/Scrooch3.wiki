@@ -4,5 +4,5 @@
 
 ---
 
-### **Addons**
+## **Addons**
 ### [changeButton.js](https://github.com/scrooch-project/Scrooch3/wiki/changeButton.js)
