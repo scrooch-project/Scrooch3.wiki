@@ -19,43 +19,24 @@ Start here if you’re new to Scrooch 3:
 
 ---
 
-## 🔹 Add-ons
-
-Add-ons are optional scripts that extend Scrooch 3 without touching core files.
-
-* **[[Official Add-ons](https://chatgpt.com/c/addons)](./addons)** – Custom buttons, dark themes, rainbow blocks, animated footer, quick refresh.
-* **[[Add-on Configuration](https://chatgpt.com/c/addons#config-txt)](./addons#config-txt)** – Enable or disable addons easily using `scrooch3/config.txt`.
-* **[[Create Your Own Add-on](https://chatgpt.com/c/addons#create-your-own)](./addons#create-your-own)** – Guide for beginners to add their own features.
-
----
-
-## 🔹 Extensions
-
-For more advanced customization, you can create or add **extensions**:
-
-* **[[NewExtensions.js](https://chatgpt.com/c/extensions#newextensions)](./extensions#newextensions)** – Add blocks, UI tweaks, or helper scripts safely.
-* **[[Extensions API Guide](https://chatgpt.com/c/extensions#api)](./extensions#api)** – How to structure extensions and combine them with addons.
-
----
-
 ## 🔹 Examples & Showcases
 
-See what’s possible with Scrooch 3:
+## 🐱 CattyMod
+A fun mod based on Scratch that has weird tools like- A Linux Distro?!
 
-* **Minimal Scrooch** – Core editor with no extras
-* **Fully Modded Scrooch** – All official addons and extensions enabled
-* **Custom UI Scrooch** – Dark theme, custom buttons, and interactive blocks
+🔗 **Live Site:** [cattymod.app/editor](https://cattymod.github.io/editor/)
 
----
+## 🥚 EggMod
+The "eggiest" scratch mod!
 
-## 🔹 FAQ & Troubleshooting
-
-* Common beginner mistakes
-* How to fix broken addons
-* Refresh tips (CTRL+SHIFT+R)
+🔗 **Live Site:** [ezzyplanet493.github.io/eggmod](https://ezzyplanet493.github.io/eggmod/)
 
 ---
 
+## 🧪 More demos coming soon...
+We'll add more Scrooch-powered mods here in the future, so stay tuned!
+
+---
 ### 💡 Pro Tips
 
 * **Preview often** – Refresh your mod after edits to see updates.
