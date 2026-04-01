@@ -131,57 +131,7 @@ TurboWarp Packager
 
 You can now add your own custom button next to the **“See Inside”** button!
 
-### 🧩 Step 1: Edit the Button Script
-
-1. Go to your repository and open:
-
-```id="fdtwn9"
-scrooch3/changeButton.js
-```
-
-2. Find:
-
-```js id="8bmxol"
-link.href = "https://www.cattymod.app";
-```
-
-👉 Replace with your own URL.
-
-3. Then find:
-
-```js id="phafw8"
-span.textContent = "Homepage";
-```
-
-👉 Change the button text.
-
----
-
-### 📄 Step 2: Enable the Script
-
-1. Open both:
-
-   * `index.html`
-   * `editor.html`
-
-2. Paste this under the **second-to-last line**:
-
-```html id="xsssrz"
-<script src="scrooch3/changeButton.js"></script>
-```
-
----
-
-### ✅ Done!
-
-🎉 Your custom push button will now appear next to the **“See Inside”** button.
-
----
-
-### ⚠️ Important Notes
-
-* This feature **ONLY works on Scrooch 3 versions made on April 1st, 2026 and onwards**
-* Older versions must manually add `changeButton.js` for it to work
+[Open This Guide](https://github.com/scrooch-project/Scrooch3/wiki/changeButton.js) to learn how to add it!
 
 ---
 
