@@ -129,9 +129,9 @@ TurboWarp Packager
 
 ## 🔘 7. Try new addons like adding a custom button and changing the navbar colour! (NEW in Scrooch 3)
 
-You can now add your own custom button next to the **“See Inside”** button!
+You can now add your own custom button next to the **“See Inside”** button, you can even change the navbar colour and there are more addons to come!
 
-[Open This Guide](https://github.com/scrooch-project/Scrooch3/wiki/🍓-Addons) to learn how to add it!
+[Open This Guide](https://github.com/scrooch-project/Scrooch3/wiki/🍓-Addons) to learn how to add them!
 
 ---
 
