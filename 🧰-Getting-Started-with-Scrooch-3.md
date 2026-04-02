@@ -127,11 +127,11 @@ TurboWarp Packager
 
 ---
 
-## 🔘 7. Add a Custom Push Button (NEW in Scrooch 3)
+## 🔘 7. Try new addons like adding a custom button and changing the navbar colour! (NEW in Scrooch 3)
 
 You can now add your own custom button next to the **“See Inside”** button!
 
-[Open This Guide](https://github.com/scrooch-project/Scrooch3/wiki/changeButton.js) to learn how to add it!
+[Open This Guide](https://github.com/scrooch-project/Scrooch3/wiki/🍓-Addons) to learn how to add it!
 
 ---
 
