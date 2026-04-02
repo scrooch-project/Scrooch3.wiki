@@ -6,3 +6,8 @@ Put it in your project by adding this below the 2nd to last line on index.html a
 ```html id="xsssrz"
 <script src="scrooch3/theme.js"></script>
 ```
+
+
+***
+
+**Note:** _CattyMod uses a customised version of theme.js that uses cookies._
