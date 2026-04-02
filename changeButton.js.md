@@ -36,6 +36,7 @@ span.textContent = "Google";
 1. Open both:
     * `index.html`
     * `editor.html`
+    * `fullscreen.html`
 2. Paste this under the **second-to-last line**:
 
 ```html id="xsssrz"
