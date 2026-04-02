@@ -58,7 +58,7 @@ You can customize browser titles, alert messages, and other prompts that show yo
 
 **Steps:**
 
-1. Open **both** `js/editor.js` and `js/player.js`.
+1. Open **both** `js/editor.js`, `js/player.js` and `js/fullscreen.js`.
 2. Press **Ctrl+F** and search for:
 
 ```id="uz3mfv"
@@ -81,7 +81,7 @@ You can display your favorite Scratch projects at the bottom of your mod.
 1. Create a **studio** on Scratch and add the projects you want to feature.
 2. Copy the **studio ID** from the URL:
    *Example:* `https://scratch.mit.edu/studios/51500179` → ID = `51500179`
-3. Open **`js/editor.js`** and **`js/player.js`**.
+3. Open **`js/editor.js`**, **`js/player.js`** and **`js/fullscreen.js`**.
 4. Press **Ctrl+F** and search for the default ID:
 
 ```id="ya9bkm"
@@ -101,7 +101,7 @@ You can replace the footer links (like “TurboWarp Packager” or “Source Cod
 
 **Steps:**
 
-1. Open **`js/editor.js`** and **`js/player.js`**.
+1. Open **`js/editor.js`**, **`js/player.js`** and **`js/fullscreen.js`**
 2. Press **Ctrl+F** and search for:
 
 ```id="psm1up"
