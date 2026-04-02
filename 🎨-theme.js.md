@@ -2,7 +2,7 @@
 
 ***
 
-Put it in your project by adding this below the 2nd to last line on index.html and editor.html:
+Put it in your project by adding this below the 2nd to last line on index.html, editor.html and fullscreen.html:
 ```html id="xsssrz"
 <script src="scrooch3/theme.js"></script>
 ```
