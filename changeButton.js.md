@@ -48,3 +48,6 @@ span.textContent = "Google";
 ### ✅ Done!
 
 🎉 Your custom push button will now appear next to the **“See Inside”** button.
+
+***
+**Note:** _CattyMod uses a custom version of changeButton.js that changes depending if you are on the editor or not._
