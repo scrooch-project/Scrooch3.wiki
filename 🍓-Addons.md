@@ -10,3 +10,6 @@ Edit the useless "PenguinMod Feedback" button to be your own button of your choi
 
 ## [🎨 theme.js](https://github.com/scrooch-project/Scrooch3/wiki/🎨-theme.js)
 Change the navbar colour
+
+## [🏠 home.js](https://github.com/scrooch-project/Scrooch3/wiki/home.js)
+Add an icon to the navigation bar
