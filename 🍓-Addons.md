@@ -13,3 +13,6 @@ Change the navbar colour
 
 ## [🏠 home.js](https://github.com/scrooch-project/Scrooch3/wiki/home.js)
 Add an icon to the navigation bar
+
+## [📂 default.js](https://github.com/scrooch-project/Scrooch3/wiki/default.js)
+Change the default project in your mod!
