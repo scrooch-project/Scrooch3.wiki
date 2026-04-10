@@ -12,7 +12,7 @@ Unlike editing `editor.js` or `player.js`, addons are:
 
 Want to see how an addon works?
 
-👉 [[View example addon](https://github.com/scrooch-project/Scrooch3/blob/editor/scrooch3/changeButton.js)](https://github.com/scrooch-project/Scrooch3/blob/editor/scrooch3/changeButton.js)
+👉 [View example addon](https://github.com/scrooch-project/Scrooch3/blob/editor/scrooch3/changeButton.js)
 
 ---
 
