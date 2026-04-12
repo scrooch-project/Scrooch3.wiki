@@ -25,12 +25,6 @@ Start here if you’re new to Scrooch 3:
 A fun mod based on Scratch that has weird tools like- A Linux Distro?!
 
 🔗 **Live Site:** [cattymod.app/editor](https://cattymod.github.io/editor/)
-
-## 🥚 EggMod
-The "eggiest" scratch mod!
-
-🔗 **Live Site:** [ezzyplanet493.github.io/eggmod](https://ezzyplanet493.github.io/eggmod/)
-
 ---
 
 ## 🧪 More demos coming soon...
