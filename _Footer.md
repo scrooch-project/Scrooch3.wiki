@@ -7,4 +7,3 @@
 <h1 align="center">
   Scrooch 3
 </h1>
-Made with 💖 by Noahscratch493
