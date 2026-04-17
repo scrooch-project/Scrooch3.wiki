@@ -2,7 +2,7 @@
 
 ***
 
-📦 First, Extract the `zip` we downloaded
+📦 First, Extract the `Scrooch3-editor.zip` we downloaded
 
 📁 Secondly, Drag the folder from your file manager into **[Neocities](https://neocities.org/dashboard)** (Don't use Upload button)
 
