@@ -13,3 +13,5 @@ To include it in your project, add this **just above the second-to-last line** i
 ```html
 <script src="scrooch3/default.js"></script>
 ```
+## Fact
+This addon does the exact same feature as the unsupported Scrooch 2 so there is no point of using Scrooch 2!
