@@ -8,4 +8,4 @@
 
 ⏭️ Next, Go to the **[Getting Started Guide](https://github.com/scrooch-project/Scrooch3/wiki/%F0%9F%A7%B0-Getting-Started-with-Scrooch-3)** to start but skip to step 3 as before that, it's all about GitHub.
 
-🏳️ Finally, go wild! Explore more in the **[Scrooch 3](https://github.com/scrooch-project/Scrooch3/wiki/)** such as Addons!
+🏳️ Finally, go wild! Explore more in the **[Scrooch 3 Wiki](https://github.com/scrooch-project/Scrooch3/wiki/)** such as Addons!
