@@ -161,3 +161,5 @@ Once your mod is working, don’t be afraid to try different things:
 ---
 
 Scrooch 3 is based on [PenguinMod’s `gh-pages` branch](https://github.com/PenguinMod/penguinmod.github.io/tree/gh-pages/). Have fun creating your own Scratch-powered mod! 🎉
+
+Also, if you just created a mod, Drop it in a blank issue for a shout-out!
