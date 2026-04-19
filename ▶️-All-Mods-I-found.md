@@ -4,14 +4,14 @@ _All Scrooch Mods listed here, thank you for using Scrooch! I thought no one wou
 
 ***
 
-### [cattymod/editor](https://studio.cattymod.app)
+[cattymod/editor](https://studio.cattymod.app)
 
-### [Scaty-Web/studio](https://Scaty-Web.github.io/studio) _(This is a Turkish Scratch Mod)
+[Scaty-Web/studio](https://Scaty-Web.github.io/studio) _(This is a Turkish Scratch Mod)_
 
-### [GamelodeonStudios/GamelodeonRun](https://github.com/GamelodeonStudios/GamelodeonRun) _(This doesn't have GitHub Pages so this is the repo link, no edits?)_
+[GamelodeonStudios/GamelodeonRun](https://github.com/GamelodeonStudios/GamelodeonRun) _(This doesn't have GitHub Pages so this is the repo link, no edits?)_
 
-### [catcordz-sys/Cloudmod](https://github.com/catcordz-sys/Cloudmod) _(This doesn't have GitHub Pages so this is the repo link, no edits?)_
+[catcordz-sys/Cloudmod](https://github.com/catcordz-sys/Cloudmod) _(This doesn't have GitHub Pages so this is the repo link, no edits?)_
 
-### [shinp012311/My-1st-scrooch](https://github.com/shinp012311/My-1st-scrooch) _(This doesn't have GitHub Pages so this is the repo link, no edits?)_
+[shinp012311/My-1st-scrooch](https://github.com/shinp012311/My-1st-scrooch) _(This doesn't have GitHub Pages so this is the repo link, no edits?)_
 
-### [aydenfenton5-gif/Ayden-](https://github.com/aydenfenton5-gif/Ayden-) _(This doesn't have GitHub Pages so this is the repo link, no edits?)_
+[aydenfenton5-gif/Ayden-](https://github.com/aydenfenton5-gif/Ayden-) _(This doesn't have GitHub Pages so this is the repo link, no edits?)_
