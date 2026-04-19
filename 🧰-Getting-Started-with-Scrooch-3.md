@@ -47,8 +47,10 @@ You can change how your mod looks by swapping out icons and images. Some common 
 | `static/assets/9525874be2b1d66bd448bf53400011a9.svg` | Green Flag icon (editor UI)       |
 | `static/blocks-media/green-flag.svg`                 | “When Flag Clicked” block icon    |
 | `static/blocks-media/blue-flag.svg`                  | Keep the same as `green-flag.svg` |
+| `static/assets/c80022cd3424a0dc9635de89433cf08e.svg` | "Show" Icon                       |
+| `static/assets/e214dc66bba3d014deaa931a2be33f53.svg` | "Hide" Icon                       |
 
-💡 **Pro Tip:** Keep file names the same or update references in `editor.js` if you rename them.
+💡 **Pro Tip:** Keep file names the same or you might break the editor!
 
 ---
 
