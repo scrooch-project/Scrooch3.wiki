@@ -21,14 +21,7 @@ Start here if you’re new to Scrooch 3:
 
 ## 🔹 Examples & Showcases
 
-## 🐱 CattyMod
-A fun mod based on Scratch that has weird tools like- A Linux Distro?!
-
-🔗 **Live Site:** [cattymod.app/editor](https://cattymod.github.io/editor/)
----
-
-## 🧪 More demos coming soon...
-We'll add more Scrooch-powered mods here in the future, so stay tuned!
+[Click Here](https://github.com/scrooch-project/Scrooch3/wiki/%E2%96%B6%EF%B8%8F-All-Mods-I-found) to see Scrooch Mods I have found!
 
 ---
 ### 💡 Pro Tips
