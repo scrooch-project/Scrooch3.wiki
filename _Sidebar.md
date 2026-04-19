@@ -5,5 +5,5 @@
 
 ### [🍓 Addons](https://github.com/scrooch-project/Scrooch3/wiki/🍓-Addons)
 
-### [▶️ Examples](https://github.com/scrooch-project/Scrooch3/wiki/%E2%96%B6%EF%B8%8F-All-Mods-I-found)
+### [▶️ Examples](https://github.com/scrooch-project/Scrooch3/wiki/%E2%96%B6%EF%B8%8F-All-Scrooch-Mods-I-found)
 
