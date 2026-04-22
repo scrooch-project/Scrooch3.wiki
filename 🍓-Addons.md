@@ -21,4 +21,4 @@ Change the default project in your mod!
 Remove the broken extension called "Better text blocks"
 
 ***
-_Note: Some or all of the addons might not be available depending on when you created your Mod. You can always import the addons by uploading files and putting them in the scrooch3 directory._
+**Note:** _Some or all of the addons might not be available depending on when you created your Mod. You can always import the addons by uploading files and putting them in the scrooch3 directory._
