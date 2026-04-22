@@ -11,11 +11,11 @@ Edit the useless "PenguinMod Feedback" button to be your own button of your choi
 ## [🎨 theme.js](https://github.com/scrooch-project/Scrooch3/wiki/🎨-theme.js)
 Change the navbar colour
 
-## [🏠 home.js](https://github.com/scrooch-project/Scrooch3/wiki/home.js)
+## [🏠 home.js](https://github.com/scrooch-project/Scrooch3/wiki/🏠-home.js)
 Add an icon to the navigation bar
 
-## [📂 default.js](https://github.com/scrooch-project/Scrooch3/wiki/default.js)
+## [📂 default.js](https://github.com/scrooch-project/Scrooch3/wiki/📂-default.js)
 Change the default project in your mod!
 
-## [👎 extwrong.js](https://github.com/scrooch-project/Scrooch3/wiki/default.js)
+## [👎 extwrong.js](https://github.com/scrooch-project/Scrooch3/wiki/👎-extwrong.js)
 Remove the broken extension called "Better text blocks"
