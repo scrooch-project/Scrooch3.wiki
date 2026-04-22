@@ -17,8 +17,7 @@ Add an icon to the navigation bar
 ## [📂 default.js](https://github.com/scrooch-project/Scrooch3/wiki/📂-default.js)
 Change the default project in your mod!
 
-## [👎 extwrong.js](https://github.com/scrooch-project/Scrooch3/wiki/👎-extwrong.js)
-Remove the broken extension called "Better text blocks"
-
+## [🪥 tidyui.js](https://github.com/scrooch-project/Scrooch3/wiki/🪥-tidyui.js)
+Removes some parts of your mod that are useless!
 ***
 **Note:** _Some or all of the addons might not be available depending on when you created your Mod. You can always import the addons by uploading files and putting them in the scrooch3 directory._
