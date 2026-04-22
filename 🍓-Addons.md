@@ -16,3 +16,6 @@ Add an icon to the navigation bar
 
 ## [📂 default.js](https://github.com/scrooch-project/Scrooch3/wiki/default.js)
 Change the default project in your mod!
+
+## [👎 extwrong.js](https://github.com/scrooch-project/Scrooch3/wiki/default.js)
+Remove the broken extension called "Better text blocks"
