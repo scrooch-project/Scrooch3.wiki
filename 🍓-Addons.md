@@ -19,5 +19,9 @@ Change the default project in your mod!
 
 ## [🪥 tidyui.js](https://github.com/scrooch-project/Scrooch3/wiki/🪥-tidyui.js)
 Removes some parts of your mod that are useless!
+
+## [📝 moreNames](https://github.com/scrooch-project/Scrooch3/wiki/%F0%9F%93%9D-moreNames)
+Makes more of your Scratch Mod's name appear in your mod!
+
 ***
 **Note:** _Some or all of the addons might not be available depending on when you created your Mod. You can always import the addons by uploading files and putting them in the scrooch3 directory._
