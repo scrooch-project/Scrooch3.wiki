@@ -15,3 +15,6 @@ _All Scrooch Mods listed here, thank you for using Scrooch! I thought no one wou
 [shinp012311/My-1st-scrooch](https://github.com/shinp012311/My-1st-scrooch) _(This doesn't have GitHub Pages so this is the repo link, no edits?)_
 
 [aydenfenton5-gif/Ayden-](https://github.com/aydenfenton5-gif/Ayden-) _(This doesn't have GitHub Pages so this is the repo link, no edits?)_
+
+[gaiawindwave90/ding-ditch](https://gaiawindwave90.github.io/ding-ditch/)
+
