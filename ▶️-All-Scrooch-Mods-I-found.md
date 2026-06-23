@@ -6,7 +6,7 @@ _All Scrooch Mods listed here, thank you for using Scrooch! I thought no one wou
 
 [cattymod/editor](https://studio.cattymod.app)
 
-[Scaty-Web/studio](https://Scaty-Web.github.io/studio) _(This is a Turkish Scratch Mod)_
+[Scaty-Web/studio](https://Scaty-Web.github.io/studio)
 
 [GamelodeonStudios/GamelodeonRun](https://github.com/GamelodeonStudios/GamelodeonRun) _(This doesn't have GitHub Pages so this is the repo link, no edits?)_
 
