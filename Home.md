@@ -21,7 +21,7 @@ Start here if you’re new to Scrooch 3:
 
 ## 🔹 Examples & Showcases
 
-[Click Here](https://github.com/scrooch-project/Scrooch3/wiki/%E2%96%B6%EF%B8%8F-All-Mods-I-found) to see Scrooch Mods I have found!
+[Click Here](https://github.com/scrooch-project/Scrooch3/wiki/%E2%96%B6%EF%B8%8F-All-Scrooch-Mods-I-found) to see Scrooch Mods I have found!
 
 ---
 ### 💡 Pro Tips
