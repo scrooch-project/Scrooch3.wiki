@@ -22,11 +22,3 @@ Start here if you’re new to Scrooch 3:
 ## 🔹 Examples & Showcases
 
 [Click Here](https://github.com/scrooch-project/Scrooch3/wiki/%E2%96%B6%EF%B8%8F-All-Scrooch-Mods-I-found) to see Scrooch Mods I have found!
-
----
-### 💡 Pro Tips
-
-* **Preview often** – Refresh your mod after edits to see updates.
-* **Keep core stable** – Only edit `editor.js` or `player.js` for small tweaks.
-* **Use `scrooch3/` folder** – All addons, extensions, and config go here.
-* **Experiment safely** – You can always remove or disable scripts without breaking the editor.
