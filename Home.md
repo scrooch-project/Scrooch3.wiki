@@ -4,7 +4,7 @@
 
 Welcome to the **Scrooch 3 Wiki**, your one-stop guide for creating, modding, and extending your own Scratch-powered editor! 🎉
 
-Scrooch 3 is built on **PenguinMod**, with extra features, addons, and extensions that let you make it truly your own. This wiki will guide you from setup to advanced customization.
+Scrooch 3 is built on **PenguinMod**, with extra features that let you make it truly your own. This wiki will guide you from setup to advanced customization.
 
 ---
 
@@ -22,3 +22,7 @@ Start here if you’re new to Scrooch 3:
 ## 🔹 Examples & Showcases
 
 [Click Here](https://github.com/scrooch-project/Scrooch3/wiki/%E2%96%B6%EF%B8%8F-All-Scrooch-Mods-I-found) to see Scrooch Mods I have found!
+
+## 🔹 Want to be advanced?
+
+Most scratch mods are created from either [scratchfoundation/scratch-gui](https://github.com/scratchfoundation/scratch-gui) or [turbowarp/scratch-gui](https://github.com/turbowarp/scratch-gui). If you want to create a more complex mod, use those.
