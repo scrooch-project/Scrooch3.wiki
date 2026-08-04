@@ -18,4 +18,4 @@ _All Scrooch Mods listed here, thank you for using Scrooch! I thought no one wou
 
 [gaiawindwave90/ding-ditch](https://gaiawindwave90.github.io/ding-ditch/)
 
-[splatshop/GoatedCode/](https://splatshop.github.io/GoatedCode/) _(This uses Dango as the default sprite, but I made that.)_
+[splatshop/GoatedCode](https://splatshop.github.io/GoatedCode/) _(This uses Dango as the default sprite, but I made that.)_
