@@ -4,7 +4,7 @@ _All Scrooch Mods listed here, thank you for using Scrooch! I thought no one wou
 
 ***
 
-[cattymod/editor](https://studio.cattymod.app)
+[cattymod/editor](https://cattymod.app/editor) _(This is an old version of CattyMod)_
 
 [Scaty-Web/studio](https://Scaty-Web.github.io/studio)
 
@@ -18,3 +18,4 @@ _All Scrooch Mods listed here, thank you for using Scrooch! I thought no one wou
 
 [gaiawindwave90/ding-ditch](https://gaiawindwave90.github.io/ding-ditch/)
 
+[splatshop/GoatedCode/](https://splatshop.github.io/GoatedCode/) _(This uses Dango as the default sprite, but I made that.)_
