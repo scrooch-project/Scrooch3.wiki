@@ -63,13 +63,13 @@ You can customize browser titles, alert messages, and other prompts that show yo
 2. Press **Ctrl+F** and search for:
 
 ```id="uz3mfv"
-PenguinMod
+Scrooch3
 ```
 
 3. In the replace field, enter your mod name (or any text you want to show).
 4. Click **Replace All**.
 
-🎉 All default prompts that said `"PenguinMod"` will now show your custom text.
+🎉 Some places that said `"Scrooch3"` will now show your mod's name.
 
 ---
 
@@ -112,7 +112,6 @@ TurboWarp Packager
 3. You’ll see code blocks like this:
 
 ```js id="b6u6sr"
-}, 'TurboWarp Packager'), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("a", {
   href: "https://docs.turbowarp.org/embedding"
 }, 'Embedding'), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("a", {
   href: "https://docs.turbowarp.org/url-parameters"
@@ -128,9 +127,9 @@ TurboWarp Packager
 
 ---
 
-## 🔘 7. Try new addons like adding a custom button and changing the navbar colour! (NEW in Scrooch 3)
+## 🔘 7. Add way more features to your mod
 
-You can now add your own custom button next to the **“See Inside”** button, you can even change the navbar colour and there are even more addons to come!
+You can add your own custom button next to the **“See Inside”** button, change the navbar colour and more!
 
 [Open This Guide](https://github.com/scrooch-project/Scrooch3/wiki/🍓-Addons) to learn how to add them!
 
@@ -139,10 +138,8 @@ You can now add your own custom button next to the **“See Inside”** button, 
 ## 🎨 8. Extra Tips for Beginners
 
 * **Preview often:** Refresh your GitHub Pages link with **CTRL+SHIFT+R** after edits to see updates.
-* **Use meaningful names:** Pick names for prompts and links that make sense to you.
 * **Backup before big changes:** Copy your files before doing a big Replace All.
 * **Experiment safely:** The template is designed to be easy to tweak. Nothing will break permanently if you follow the steps carefully.
-* **Start small:** Try changing prompts or featured projects first before tackling assets and footers.
 
 ---
 
