@@ -4,14 +4,13 @@ Welcome to the **Scrooch 3 Modding Framework**! This guide will help you set up 
 
 ## 🧪 1. Create Your Mod Repository
 
-Scrooch 3 is hosted as a GitHub template. To make your own copy:
+Scrooch 3 is hosted as a GitHub repository. To make your own copy:
 
-1. Go to the **Scrooch 3 template** page:
-   👉 [Scrooch 3 Template](https://github.com/new?template_name=Scrooch3&template_owner=scrooch-project&use_v2_form=false)
-2. GitHub will open the **“Create a new repository from template”** page.
+1. Fork Scrooch 3 via this link:
+   👉 [Fork Scrooch 3](https://github.com/scrooch-project/scrooch3/fork)
+2. GitHub will open the **“Fork repository”** page.
 3. Enter a **Repository name** for your mod (e.g., `MyScroochMod`).
-4. Make it **Public**.
-5. Click **Create repository from template**.
+4. Click **Create fork**.
 
 ✅ Now you have your own repository ready to edit.
 
