@@ -1,6 +1,6 @@
 _All Scrooch Mods listed here, thank you for using Scrooch! I thought no one would use it_
 
-(Also **most** of the links here go to GitHub repos as they haven't edited or had [Github pages](https://pages.github.com) turned on)
+(Also **most** of the links here go to GitHub repos as they haven't edited or had [Github Pages](https://pages.github.com) turned on)
 
 ***
 
