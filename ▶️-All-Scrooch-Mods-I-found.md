@@ -19,3 +19,5 @@ _All Scrooch Mods listed here, thank you for using Scrooch! I thought no one wou
 [gaiawindwave90/ding-ditch](https://gaiawindwave90.github.io/ding-ditch/)
 
 [splatshop/GoatedCode](https://splatshop.github.io/GoatedCode/) _(This uses Dango as the default sprite, but I made that.)_
+
+[Snack 3.0](https://snack-is-an-app.netlify.app)
