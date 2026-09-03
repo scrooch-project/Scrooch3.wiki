@@ -4,7 +4,7 @@ _All Scrooch Mods listed here, thank you for using Scrooch! I thought no one wou
 
 ***
 
-[cattymod/editor](https://cattymod.app/editor) _(This is an old version of CattyMod)_
+[cattymod/editor](https://cattymod.app/previous) _(This is an old version of CattyMod)_
 
 [Scaty-Web/studio](https://Scaty-Web.github.io/studio)
 
